@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KilitPusula — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0B1120; color: #E2E8F0; line-height: 1.65; margin: 0; padding: 24px 16px; }
+    main { max-width: 780px; margin: 0 auto; background: #162137; border: 1px solid #243351; border-radius: 16px; padding: 28px; }
+    h1 { color: #5EEAD4; margin-top: 0; }
+    h2 { color: #FCD34D; font-size: 18px; margin-top: 26px; }
+    a { color: #5EEAD4; }
+    .meta { color: #94A3B8; font-size: 13px; margin-bottom: 18px; }
+    hr { border: none; border-top: 1px solid #243351; margin: 28px 0; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>KilitPusula — Gizlilik Politikası</h1>
+  <p class="meta">Son güncelleme: 20 Aralık 2026 • Uygulama: com.kilitpusula.app</p>
+
+  <p><strong>KilitPusula</strong>, ebeveynlerin kendi ailelerine ait tablet, telefon ve Android TV cihazlarında ekran süresi ve kilit yönetimi yapabilmesi için geliştirilmiş bir ebeveyn denetimi uygulamasıdır.</p>
+
+  <h2>1. Toplanan Veriler</h2>
+  <ul>
+    <li><strong>Ebeveyn Hesap Bilgisi:</strong> Oturum açmak için kullanılan e-posta adresi (Supabase Auth ile şifreli olarak saklanır).</li>
+    <li><strong>Cihaz Bilgileri:</strong> Ebeveynin verdiği cihaz adı (ör. “Tablet”), cihaz türü (tablet/telefon/TV), kilit modu, kalan süre, çevrimiçi durumu, ekran açık/kapalı bilgisi ve pil yüzdesi.</li>
+    <li><strong>Güvenlik Özetleri:</strong> Ebeveyn PIN şifresi düz metin olarak saklanmaz; yalnızca SHA-256 özeti tutulur.</li>
+  </ul>
+  <p>KilitPusula; konum verisi, rehber, SMS, çağrı kaydı, kamera, mikrofon veya tarayıcı geçmişi <strong>toplamaz</strong>. Reklam SDK’sı veya üçüncü taraf izleyici <strong>içermez</strong>.</p>
+
+  <h2>2. İzinlerin Kullanım Amacı</h2>
+  <ul>
+    <li><strong>Diğer uygulamaların üzerinde gösterme (SYSTEM_ALERT_WINDOW):</strong> Ebeveyn cihazı kilitlediğinde veya verilen süre dolduğunda tam ekran kilit ekranı ve son 1 dakikalık süre uyarısını göstermek için kullanılır.</li>
+    <li><strong>Cihaz Yöneticisi (Device Admin):</strong> Çocuğun uygulamayı ebeveyn izni olmadan kolayca kaldırmasını önlemek amacıyla isteğe bağlı olarak etkinleştirilir.</li>
+    <li><strong>Ön Plan Hizmeti (specialUse):</strong> Arka planda verilen ekran süresinin ve uzaktan kilit komutlarının güvenilir şekilde uygulanmasını sağlar.</li>
+  </ul>
+
+  <h2>3. Veri Saklama ve Silme</h2>
+  <p>Tüm veriler Avrupa Birliği (Frankfurt) bölgesindeki Supabase sunucularında TLS şifrelemesi ve Satır Düzeyinde Güvenlik (RLS) ile yalnızca ilgili aile hesabına özel olarak saklanır. Ebeveynler cihazlarını uygulama içinden anında silebilir. Hesabınızın ve tüm verilerinizin kalıcı olarak silinmesini talep etmek için <a href="mailto:derspusula.destek@gmail.com">derspusula.destek@gmail.com</a> adresine yazabilirsiniz.</p>
+
+  <hr />
+
+  <h1>Privacy Policy (English Summary)</h1>
+  <p class="meta">Last updated: December 20, 2026 • Package: com.kilitpusula.app</p>
+  <p><strong>KilitPusula</strong> is a parental control app that allows parents to manage screen time and lock state on their own family tablets, phones, and Android TV devices. We collect only the parent's email address, parent-assigned device labels, lock rules, online heartbeat status, and optional battery percentage. PINs are stored only as SHA-256 hashes. We do not collect location, contacts, messages, media, browsing history, or use any advertising/analytics trackers.</p>
+  <p><code>SYSTEM_ALERT_WINDOW</code> is used solely to display the parental lock screen and countdown warning banner; optional <code>Device Admin</code> helps prevent unauthorized uninstallation; <code>foregroundServiceType="specialUse"</code> ensures reliable enforcement of timers and remote lock commands.</p>
+  <p>Data is isolated per family account via Row-Level Security on Supabase (EU Frankfurt). Parents may delete devices inside the app or request full account deletion at <a href="mailto:derspusula.destek@gmail.com">derspusula.destek@gmail.com</a>.</p>
+</main>
+</body>
+</html>
